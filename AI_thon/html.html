@@ -1,0 +1,48 @@
+!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduCode — AI-THON Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>EduCode — AI-THON Demo</h1>
+    <p class="subtitle">Interactive coding playground — HTML/CSS/JS frontend</p>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <label class="label">Exercise</label>
+      <select id="exerciseSelect" class="select"></select>
+
+      <label class="label">Code Editor</label>
+      <textarea id="codeEditor" class="editor" spellcheck="false"># Write a Python function reverse_words(s)
+def reverse_words(s):
+    # TODO: implement
+    pass
+</textarea>
+
+      <div class="controls">
+        <button id="runBtn" class="btn">Run</button>
+        <button id="testBtn" class="btn secondary">Run Tests</button>
+        <button id="hintBtn" class="btn ghost">Request Hint</button>
+      </div>
+    </section>
+
+    <section class="right">
+      <label class="label">Output & Diagnostics</label>
+      <pre id="output" class="output">No output yet.</pre>
+
+      <label class="label">LLM Suggestion</label>
+      <pre id="suggestion" class="suggestion">No suggestion yet.</pre>
+    </section>
+  </main>
+
+  <footer class="footer">Prototype — use with the AI-THON backend</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
